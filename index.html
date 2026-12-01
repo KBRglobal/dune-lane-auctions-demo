@@ -1,11 +1,98 @@
-<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,follow"><title>Dune Lane Auctions | UAE car auction guides</title><meta name="description" content="A fictional UAE auction house with sample lots and practical buyer guides."><style>*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#f7f2e8;color:#27241e;font:17px/1.55 system-ui,sans-serif}header,footer{max-width:1320px;margin:auto;padding:23px 5vw;display:flex;align-items:center;justify-content:space-between;gap:20px;border-bottom:1px solid #c8bdac}a{color:inherit}header a,footer a{text-decoration:none}nav{display:flex;gap:24px;font-size:.9rem}.wordmark{font:bold clamp(20px,3vw,35px)/1.1 Georgia,serif;letter-spacing:-.05em}main{max-width:1320px;margin:auto}.hero{display:grid;grid-template-columns:1fr 1fr;align-items:stretch}.hero div{padding:clamp(32px,7vw,100px) 5vw}.hero img{width:100%;height:100%;max-height:530px;object-fit:cover}.hero h1,.story h1,h2{font:normal clamp(48px,6.7vw,94px)/.99 Georgia,serif;letter-spacing:-.06em;margin:0}.hero p{max-width:35ch;margin:24px 0}.button{display:inline-block;border-radius:100px;text-decoration:none;padding:10px 22px;color:#fff8ed;background:#30483a}.journal,.about,.story{padding:48px 5vw;border-top:1px solid #c8bdac}h2{font-size:clamp(35px,4vw,60px)}.stories{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr));gap:30px;margin-top:26px}.stories a{display:block;text-decoration:none;border-top:3px solid #30483a;padding:16px 0}.stories h3{font: 29px/1.15 Georgia,serif;margin:12px 0}.stories p,.about p{max-width:58ch}.story{max-width:800px;margin:auto}.story h1{font-size:clamp(40px,6vw,76px);margin:24px 0}.copy{white-space:pre-line;font:20px/1.65 Georgia,serif}time,footer{font-size:.86rem}footer{border-block:1px solid #c8bdac}a:focus-visible{outline:3px solid #8b4e29;outline-offset:4px}@media(max-width:720px){.hero{grid-template-columns:1fr}.hero img{max-height:240px}.hero div{padding:32px 5vw}.hero h1{font-size:48px}nav{gap:10px;font-size:.8rem}footer{flex-wrap:wrap}}
-</style><meta name="octypo-site" content="https://engine-production-4f96.up.railway.app/sites/dune-lane-auctions"></head> <body><header><a href="https://engine-production-4f96.up.railway.app/sites/dune-lane-auctions" class="wordmark">Dune Lane Auctions</a><nav><a href="https://engine-production-4f96.up.railway.app/sites/dune-lane-auctions#journal">Buyer guides</a><a href="https://engine-production-4f96.up.railway.app/sites/dune-lane-auctions#about">About us</a></nav></header> <main><section class="hero"><div><h1>Know the car before you bid.</h1><p>Independent buying guides for UAE car auctions. Compare lots, read inspection notes and plan your first bid.</p><a class="button" href="#journal">Explore buyer guides ↓</a></div><img alt="Silver sports car" src="https://engine-production-4f96.up.railway.app/octypo-brand/auction-car.webp"></section><section class="journal"><h2>Sample auction lots</h2><div class="stories"><div><h3>2021 Toyota Camry SE</h3><p>Lot 101 · Sedan · 64,000 km</p></div><div><h3>2020 Nissan Patrol SE</h3><p>Lot 102 · SUV · 81,000 km</p></div><div><h3>2022 Mazda CX-5</h3><p>Lot 103 · Crossover · 42,000 km</p></div></div><small>Fictional inventory for this demo.</small></section><section class="journal" id="journal"><h2>Buyer guides</h2><div class="stories"><div id="original-guides"><a href="https://engine-production-4f96.up.railway.app/sites/dune-lane-auctions/journal/before-you-bid"><h3>What to check before your first bid</h3></a><a href="https://engine-production-4f96.up.railway.app/sites/dune-lane-auctions/journal/compare-two-lots"><h3>How to compare two used cars at auction</h3></a></div></div></section><section class="about" id="about"><h2>The auction desk</h2><p>At Dune Lane Auctions, we help buyers read the listing, compare cars and prepare for auction day.</p></section></main> <footer><a href="https://engine-production-4f96.up.railway.app/sites/dune-lane-auctions">Dune Lane Auctions</a><span>UAE car auction guides · Demo website</span></footer><script type="module">
-const root=new URL(document.querySelector('meta[name="octypo-site"]').content);
-const articles=await fetch(root.href+'/feed.json').then(r=>r.ok?r.json():{articles:[]}).catch(()=>({articles:[]}));
-const list=document.querySelector('.stories #original-guides');
-for(const article of articles.articles){
-  const link=document.createElement('a'),title=document.createElement('h3'),intro=document.createElement('p');
-  link.href=root.href+'/journal/'+encodeURIComponent(article.id);
-  title.textContent=article.title; intro.textContent=article.body.slice(0,145);link.append(title,intro);list.before(link);
-}
-</script></body></html>
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex,follow">
+  <meta name="description" content="Practical guides for buying used cars at auction in the UAE.">
+  <title>Dune Lane Auctions</title>
+  
+  <link rel="stylesheet" href="https://engine-production-4f96.up.railway.app/octypo-brand/dune/auction.css">
+  <link rel="preload" href="https://engine-production-4f96.up.railway.app/octypo-brand/dune/geist.woff2" as="font" type="font/woff2" crossorigin>
+<meta name="octypo-site" content="https://engine-production-4f96.up.railway.app/sites/dune-lane-auctions"></head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <div class="ticker"><div class="wrap"><span>Dubai &amp; Sharjah</span><span>View the upcoming sales</span><span>Explore our buyer guides</span></div></div>
+  <header class="mast"><div class="wrap">
+    <a class="wordmark" href="https://engine-production-4f96.up.railway.app/sites/dune-lane-auctions" aria-label="Dune Lane Auctions home"><span>Dune Lane</span><small>Auctions</small></a>
+    <nav aria-label="Main navigation"><a href="https://engine-production-4f96.up.railway.app/sites/dune-lane-auctions#auctions">Auctions</a><a href="https://engine-production-4f96.up.railway.app/sites/dune-lane-auctions#vehicles">Vehicles</a><a href="https://engine-production-4f96.up.railway.app/sites/dune-lane-auctions#journal">Buyer guides</a></nav>
+    <a class="workspace" href="https://engine-production-4f96.up.railway.app/admin/agency"><span class="desktop-label">Agency workspace</span><span class="phone-label">Sign in</span> <span aria-hidden="true">↗</span></a>
+    <details class="mobile-nav"><summary aria-label="Show navigation">☰</summary><nav aria-label="Mobile navigation">
+      <a href="https://engine-production-4f96.up.railway.app/sites/dune-lane-auctions#auctions">Auctions</a><a href="https://engine-production-4f96.up.railway.app/sites/dune-lane-auctions#vehicles">Vehicles</a><a href="https://engine-production-4f96.up.railway.app/sites/dune-lane-auctions#journal">Buyer guides</a>
+    </nav></details>
+  </div></header>
+  <main id="main"><section class="banner" aria-labelledby="sale-title">
+  <img src="https://engine-production-4f96.up.railway.app/octypo-brand/guides/evening-lot.webp" alt="Vehicles lined up under the lights in an evening sales yard" fetchpriority="high">
+  <div class="banner-copy"><p>Dubai &amp; Sharjah</p><h1 id="sale-title">After hours <em>auction</em></h1><p class="sub">Explore the cars in our evening auction preview.</p>
+  <div class="actions"><a class="primary" href="#auctions">Upcoming auctions</a><a class="glass" href="#vehicles">Browse vehicles</a></div></div>
+</section>
+<section class="stock wrap" id="vehicles">
+  <form class="lot-search" action="https://engine-production-4f96.up.railway.app/sites/dune-lane-auctions#vehicles" method="get" role="search" aria-label="Find vehicles">
+    <label>Search inventory<input type="search" name="car" value="" maxlength="120" placeholder="Make, model or lot"></label>
+    <label>Make<select name="make"><option value="">All makes</option><option value="GMC">GMC</option><option value="Mazda">Mazda</option><option value="Porsche">Porsche</option></select></label><label>Model<select name="model"><option value="">All models</option><option value="3">3</option><option value="Panamera">Panamera</option><option value="Sierra">Sierra</option></select></label><label>Year<select name="year"><option value="">All years</option><option value="2019">2019</option><option value="2020">2020</option><option value="2021">2021</option></select></label><label>Location<select name="yard"><option value="">Both locations</option><option value="Dubai">Dubai</option><option value="Sharjah">Sharjah</option></select></label>
+    <button type="submit">Find vehicles</button>
+  </form>
+  <div class="section-intro"><h2>Browse our <em>featured</em> vehicles</h2><p>Preview the cars in our two sample auctions. All lots and sale times are fictional.</p></div>
+  <div class="lot-grid"><article class="lot-card">
+    <img src="https://engine-production-4f96.up.railway.app/octypo-brand/auction-car.webp" alt="Dark Porsche sports saloon viewed from behind" loading="lazy">
+    <div class="lot-copy"><small>Dubai · Lot 101</small><h3>2021 Porsche Panamera</h3>
+    <p>48,600 km · Preview lot</p>
+    <details><summary>Lot details</summary><p>The example condition sheet records wear on the driver’s seat. Check the upholstery in person and match the mileage to the service invoices.</p><a href="https://engine-production-4f96.up.railway.app/sites/dune-lane-auctions/journal/reconstructing-service-history">Read the related guide</a></details></div>
+  </article><article class="lot-card">
+    <img src="https://engine-production-4f96.up.railway.app/octypo-brand/guides/repair.webp" alt="Red Mazda with its front bodywork removed" loading="lazy">
+    <div class="lot-copy"><small>Sharjah · Lot 102</small><h3>2019 Mazda 3</h3>
+    <p>82,400 km · Preview lot</p>
+    <details><summary>Lot details</summary><p>The example file lists front bodywork repairs. Compare each repair invoice to the car’s identification number and ask which items the workshop inspected.</p><a href="https://engine-production-4f96.up.railway.app/sites/dune-lane-auctions/journal/reading-body-repair-invoices">Read the related guide</a></details></div>
+  </article><article class="lot-card">
+    <img src="https://engine-production-4f96.up.railway.app/octypo-brand/guides/pickup.webp" alt="White GMC pickup being loaded onto a carrier" loading="lazy">
+    <div class="lot-copy"><small>Dubai · Lot 103</small><h3>2020 GMC Sierra</h3>
+    <p>65,200 km · Preview lot</p>
+    <details><summary>Lot details</summary><p>Collection is by carrier in this example. Confirm the pickup dimensions, whether the car rolls freely, and the loading arrangements before asking for a transport quote.</p><a href="https://engine-production-4f96.up.railway.app/sites/dune-lane-auctions/journal/planning-a-carrier-handover">Read the related guide</a></details></div>
+  </article></div>
+</section>
+<section class="hubs" id="auctions"><div class="wrap"><h2>Upcoming sales</h2><div>
+  <a href="https://engine-production-4f96.up.railway.app/sites/dune-lane-auctions?yard=Dubai#vehicles"><strong>Dubai evening sale</strong><span>Tuesday · 7:00 PM</span></a>
+  <a href="https://engine-production-4f96.up.railway.app/sites/dune-lane-auctions?yard=Sharjah#vehicles"><strong>Sharjah weekend sale</strong><span>Saturday · 5:00 PM</span></a>
+  <a href="https://engine-production-4f96.up.railway.app/sites/dune-lane-auctions#journal"><strong>First time bidding?</strong><span>Explore the buyer guides</span></a>
+</div></div></section>
+<section class="library" id="journal"><div class="wrap">
+  <div class="library-heading"><div><h2>Buyer guides</h2><p>30 prepared guides</p></div>
+    <form action="https://engine-production-4f96.up.railway.app/sites/dune-lane-auctions#journal" method="get" role="search"><label for="guide-search">Search the guides</label>
+      <div><input id="guide-search" name="q" type="search" value="" maxlength="200" placeholder="Try tyres or bid limits"><button type="submit">Search</button></div>
+    </form>
+  </div>
+  <div class="stories"><a class="guide-card" href="https://engine-production-4f96.up.railway.app/sites/dune-lane-auctions/journal/before-you-bid"><img class="guide-photo" src="https://engine-production-4f96.up.railway.app/octypo-brand/guides/showroom.webp" alt="Classic cars displayed side by side in a covered showroom." loading="lazy"><small>Buyer guide</small><h3>Before your first car auction: inspect the lot and set your maximum bid</h3><p>Match the car to its records, check what the photographs leave out, and turn your total budget into a bid you can stick to.</p></a><a class="guide-card" href="https://engine-production-4f96.up.railway.app/sites/dune-lane-auctions/journal/compare-two-lots"><small>Buyer guide</small><h3>How to compare two used cars at auction</h3><p>A lower odometer reading can make the wrong car look cheaper. Compare two lots at the same bid and see which questions change the decision.</p></a><a class="guide-card" href="https://engine-production-4f96.up.railway.app/sites/dune-lane-auctions/journal/budgeting-for-storage"><small>Buyer guide</small><h3>The storage charge hiding in a collection delay</h3><p>Turn the release deadline and transporter availability into a dated cost estimate.</p></a><a class="guide-card" href="https://engine-production-4f96.up.railway.app/sites/dune-lane-auctions/journal/checking-an-imported-car"><small>Buyer guide</small><h3>Reading an imported car&#39;s original-market paperwork</h3><p>Separate the country where a vehicle was built, the market it was sold in and the documents needed where you will use it.</p></a><a class="guide-card" href="https://engine-production-4f96.up.railway.app/sites/dune-lane-auctions/journal/commissioning-an-inspection"><small>Buyer guide</small><h3>How to brief an independent vehicle inspector</h3><p>A focused inspection request gets a buyer more than a general opinion and gives a workshop enough detail to price the next step.</p></a><a class="guide-card" href="https://engine-production-4f96.up.railway.app/sites/dune-lane-auctions/journal/confirming-loose-equipment"><small>Buyer guide</small><h3>Which loose items actually come with the auction car?</h3><p>Document removable equipment separately so a photographed roof box or parcel shelf does not silently disappear from the deal.</p></a></div><nav class="pages" aria-label="Guide pages"><a href="https://engine-production-4f96.up.railway.app/sites/dune-lane-auctions?page=1#journal" aria-label="Page 1" aria-current="page">1</a><a href="https://engine-production-4f96.up.railway.app/sites/dune-lane-auctions?page=2#journal" aria-label="Page 2">2</a><a href="https://engine-production-4f96.up.railway.app/sites/dune-lane-auctions?page=3#journal" aria-label="Page 3">3</a><a href="https://engine-production-4f96.up.railway.app/sites/dune-lane-auctions?page=4#journal" aria-label="Page 4">4</a><a href="https://engine-production-4f96.up.railway.app/sites/dune-lane-auctions?page=5#journal" aria-label="Page 5">5</a></nav>
+</div></section>
+</main>
+  <footer><div class="wrap"><a class="wordmark" href="https://engine-production-4f96.up.railway.app/sites/dune-lane-auctions">Dune Lane <small>Auctions</small></a><p>Dubai &amp; Sharjah · Demonstration auction house</p><a href="https://engine-production-4f96.up.railway.app/sites/dune-lane-auctions#journal">Buyer guides</a></div></footer>
+
+<script type="module">
+  const home = document.querySelector('meta[name="octypo-site"]')?.content;
+  const cards = document.querySelector('#journal .guide-card')?.parentElement;
+  if (home && cards) {
+    try {
+      const response = await fetch(home + '/feed.json');
+      if (response.ok) {
+        const {articles} = await response.json();
+        const links = new Set([...cards.querySelectorAll('a')].map(item => item.href));
+        const updates = document.createDocumentFragment();
+        for (const article of articles.filter(item => item.origin === 'cms').slice(0, 6)) {
+          const url = home + '/journal/' + encodeURIComponent(article.id);
+          if (links.has(url)) continue;
+          const card = document.createElement('a');
+          card.className = 'guide-card';
+          card.href = url;
+          const title = document.createElement('h3');
+          title.textContent = article.title;
+          const summary = document.createElement('p');
+          summary.textContent = article.editorial?.summary || article.body.split('\n')[0];
+          card.append(title, summary);
+          updates.append(card);
+        }
+        cards.prepend(updates);
+      }
+    } catch { /* The prepared guides remain available while the feed is offline. */ }
+  }
+</script>
+</body>
+</html>
